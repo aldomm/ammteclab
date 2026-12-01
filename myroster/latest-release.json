@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 55,
+  "build": 65,
   "available": true,
-  "releasedAt": "2026-12-01T04:16:28Z",
+  "releasedAt": "2026-12-01T12:28:06.992516Z",
   "minimumOS": "17.0",
-  "summary": "Apple Watch duties and countdowns, optional alarms, improved sign-in, device authentication and 24-hour sharing QR codes."
+  "summary": "Adds Together shared day notes, selective roster sharing and Colleagues trip trades with optional reply alerts."
 }
