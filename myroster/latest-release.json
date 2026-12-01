@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 21,
+  "build": 55,
   "available": true,
-  "releasedAt": "2026-11-25T01:46:38Z",
+  "releasedAt": "2026-12-01T04:16:28Z",
   "minimumOS": "17.0",
-  "summary": "Adds update reminders with a direct link to TestFlight."
+  "summary": "Apple Watch duties and countdowns, optional alarms, improved sign-in, device authentication and 24-hour sharing QR codes."
 }
