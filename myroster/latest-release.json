@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 65,
+  "build": 81,
   "available": true,
-  "releasedAt": "2026-12-01T12:28:06.992516Z",
+  "releasedAt": "2026-12-02T07:41:54.998653+00:00",
   "minimumOS": "17.0",
-  "summary": "Adds Together shared day notes, selective roster sharing and Colleagues trip trades with optional reply alerts."
+  "summary": "Improves shared calendars, live messages, trade blocks and layover selection, with faster loading, pull-down refresh and Watch sync fixes."
 }
