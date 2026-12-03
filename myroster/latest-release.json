@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 87,
+  "build": 92,
   "available": true,
-  "releasedAt": "2026-12-03T07:58:26.016402+00:00",
+  "releasedAt": "2026-12-03T12:47:20.364340+00:00",
   "minimumOS": "17.0",
-  "summary": "New opt-in Trip Trade board, structured offers, quick eCrew login checks, private contact options and clearer sharing guidance."
+  "summary": "New iPhone Home and Lock Screen widgets, weekday countdowns, arrival forecasts, Watch offers alerts and easier private Trade Board replies."
 }
