@@ -4,7 +4,7 @@
   "version": "1.0",
   "build": 92,
   "available": true,
-  "releasedAt": "2026-12-03T12:47:20.364340+00:00",
+  "releasedAt": "2026-12-03T12:47:20Z",
   "minimumOS": "17.0",
-  "summary": "New iPhone Home and Lock Screen widgets, weekday countdowns, arrival forecasts, Watch offers alerts and easier private Trade Board replies."
+  "summary": "Please update eRoster in TestFlight for the latest Trade Board, widgets and fixes. Tap Open TestFlight below, then Update. Your saved rosters stay safe."
 }
