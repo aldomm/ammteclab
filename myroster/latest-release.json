@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 81,
+  "build": 87,
   "available": true,
-  "releasedAt": "2026-12-02T07:41:54.998653+00:00",
+  "releasedAt": "2026-12-03T07:58:26.016402+00:00",
   "minimumOS": "17.0",
-  "summary": "Improves shared calendars, live messages, trade blocks and layover selection, with faster loading, pull-down refresh and Watch sync fixes."
+  "summary": "New opt-in Trip Trade board, structured offers, quick eCrew login checks, private contact options and clearer sharing guidance."
 }
