@@ -16,3 +16,5 @@ After device authentication, such as Face ID, Touch ID or your device passcode, 
 CrewLounge PILOTLOG and LogTen Pro export assistants, roster PDF sharing and backups are available on request. External apps and exported files follow their own privacy practices.
 
 Independent software by AMM Tec Labs. Not an official airline app or an operational aviation tool. Confirm duties, reporting times and requirements with official sources. Features depend on the installed build and device. Support: support@ammteclab.com.
+
+Optional feature tips help you discover the app after syncing, with a complete list in Settings. A one-time introduction links to eTogether HKG for family and friends.

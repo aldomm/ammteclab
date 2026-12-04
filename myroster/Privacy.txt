@@ -164,3 +164,6 @@ Private means access-controlled sharing with the selected audience, not end-to-e
 
 Policy scope
 The eCrew login, flight/weather information, operational disclaimers, Trade Board, Watch and duty-widget sections apply to eRoster. eTogether uses sharing, personal notes, device authentication and optional usage reporting; it does not collect airline login credentials or join the Trade Board. Prepared features described here become available when you install the supporting app build.
+
+App tips and companion invitation
+The automatic-tip preference, shown-tip identifiers, successful roster-sync count and whether the eTogether invitation was shown are saved locally. These discovery preferences are not uploaded and do not enable optional usage reporting. The invitation appears once after qualifying successful use; its download button and the Settings link open Apple TestFlight, which processes that visit under Apple’s privacy practices.

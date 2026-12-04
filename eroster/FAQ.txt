@@ -48,3 +48,6 @@ Reports exclude names, roster contents, crew IDs, credentials, contacts and mess
 
 How do I delete my data or get support?
 Roster deletion, Forget credentials and sharing-account deletion are separate actions. Delete cloud sharing through Friends management; private notes remain until deleted under the policy. Contact support@ammteclab.com with the app/build and steps, without passwords or unredacted crew details. See Privacy for retention, access and deletion limits.
+
+Can I switch off tips or find the eTogether download again?
+Open Settings → App tips → All tips & preferences. Automatic tips start on, show at most one per successful sync and do not repeat. The full list stays available when tips are off. Settings → eTogether HKG keeps the TestFlight download link, even after you dismiss the one-time invitation.
