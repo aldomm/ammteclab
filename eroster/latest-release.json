@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "bundleID": "com.aldoapps.myRoster",
+  "version": "1.0",
+  "build": 92,
+  "available": true,
+  "releasedAt": "2026-12-03T12:47:20Z",
+  "minimumOS": "17.0",
+  "summary": "Please update eRoster in TestFlight for the latest Trade Board, widgets and fixes. Tap Open TestFlight below, then Update. Your saved rosters stay safe."
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "bundleID": "com.aldoapps.eSalaryHKG",
+  "version": "1.0",
+  "build": 33,
+  "available": true,
+  "minimumOS": "17.0",
+  "summary": "Fixes missing payslip example images in the interactive settings help."
+}

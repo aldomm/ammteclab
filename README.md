@@ -17,3 +17,21 @@ Cloudflare DNS uses GitHub's four A records for the apex and DNS-only CNAMEs to 
 The previous `xppanelsvrquest` and `xppanelsvrvisionpro` hostnames are proxied through Cloudflare and have permanent redirect rules to the shorter hostnames. Rules preserve paths and query strings. Do not remove those records: existing links use them.
 
 App Store links omit a country code so Apple can select the visitor's storefront. The complete developer listing is also linked. No sign-in is required to browse this homepage.
+
+## eRoster address and older app compatibility
+
+The public eRoster site is https://ammteclab.com/eroster/.
+The former `/myroster/` HTML pages are static redirects that retain query strings
+and anchors. Keep them for existing app buttons and bookmarks.
+
+Older installed eRoster and eSalary builds fetch update JSON from `/myroster/`.
+After editing canonical `/eroster/` content, run:
+
+```
+python3 tools/sync_legacy_eroster.py .
+```
+
+This refreshes the legacy redirect pages and copies JSON/assets byte for byte.
+Never replace the legacy JSON endpoints with HTML redirects or delete them.
+The `com.aldoapps.myRoster` bundle identifier inside the release manifest is the
+existing app identity and must not change. Announce only approved external builds.
