@@ -1,0 +1,12 @@
+eTogether HKG
+Shared plans for the people around your roster.
+
+Connect by private QR with eRoster crew, family or other eTogether users. No airline login is required. View only the simplified roster dates that a crew member chooses to share. Two eTogether users must both approve shared notes.
+
+Add a note for one day or one inclusive period. Send a private copy to each allowed recipient, including a batch to all allowed contacts. Replies and read status stay separate. Upcoming plans includes both Sent and Received, even for dates before any roster is published. Future-month plans appear on the calendar when their month arrives; the calendar itself stays current month plus next only when a roster is available.
+
+Edit or delete your sent plans if arrangements change. Privately dismiss received entries, restore hidden messages or turn off incoming tagged batch messages. Older unmarked copies can be dismissed individually. View filters and editable contact order help you organize Friends & Family.
+
+Protect access with Face ID, Touch ID or your device passcode. Optional aggregate usage reporting starts off and can be changed in Settings. Shared entries may contain personal information; only include what you are comfortable sharing and remember that recipients can save copies.
+
+An independent personal-planning companion by AMM Tec Labs. It does not update an official crew roster, guarantee availability, or provide emergency messaging. Not an airline login, flight-operations or Trade Board app. Support: support@ammteclab.com.

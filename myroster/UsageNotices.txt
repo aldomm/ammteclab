@@ -1,0 +1,37 @@
+eRoster HKG and eTogether HKG are independent apps by AMM Tec Labs, provided for entertainment only. They are not official airline products and do not replace, amend or certify any official document, system, roster, manual, weather report, clearance or instruction with which it interfaces.
+
+Optional usage-data sharing
+On a new eRoster installation, “Share usage data with developer” is selected on the first-install screen. In eTogether, reporting stays off until enabled in Settings. In eRoster, reporting starts only if you choose “Agree & share usage data”; in eTogether, it starts when you enable the preference. You can continue without sharing; all app features remain available. After your first successful roster sync, a one-time reminder lets you keep or change your choice. Settings always lets you change it later.
+
+Usage reports help AMM Tec Labs improve reliability. They include feature counts, app version, time in the app and sync results. They do not include roster contents, names, crew IDs, locations, credentials, contacts or messages. Reports use a random installation code separate from your sharing identity. Delivery and security providers process network and attestation information; infrastructure logs can include IP addresses. See Privacy for retention and deletion details.
+
+Official sources always take precedence
+Always consult and independently verify the current official airline roster, approved manuals, dispatch information, weather briefings, NOTAMs, ATC instructions and applicable regulations. Do not use this app for flight planning, navigation, dispatch, flight or cabin operations, duty/rest compliance, reporting decisions, or any other safety-critical purpose.
+
+Data can be incomplete or wrong
+Imported schedules, crew, times, flight hours, aircraft, gates, passenger counts and airport references may be missing, delayed, outdated, misinterpreted or incorrect. Saved rosters are snapshots, not live notifications. Sync completion does not certify accuracy. Time-zone conversions and calculated totals are supplementary and must be checked against official records.
+
+Weather and runway information
+METAR, TAF, ATIS, runway indications and automatically generated alerts are supplementary displays only. A report may be unavailable, stale or outside the time of the flight. An alert is not an exhaustive hazard assessment. No alert does not mean conditions are safe. Current ATIS does not predict the runway that will be assigned; only current official sources and ATC instructions govern.
+
+Your responsibility
+You are solely responsible for deciding whether and how to use the app, verifying all information, protecting your account and complying with your employer’s rules, third-party terms and applicable law. Use only accounts and information you are authorized to access. Do not share passwords, roster records or other people’s personal information without authorization.
+
+No warranty; limits of responsibility
+To the extent permitted by applicable law, the app and its information are provided “as is” and “as available”, without warranties of accuracy, completeness, availability or fitness for a particular purpose. You use the app at your own risk. To that same extent, the developer is not liable for loss or damage arising from use of or reliance on the app. Nothing in this notice excludes or limits liability or statutory consumer rights that cannot lawfully be excluded or limited.
+
+Independent product and third-party rights
+eRoster is not affiliated with, endorsed by or certified by any airline, roster website provider, Apple, NOAA or the Hong Kong Civil Aviation Department. Third-party names identify their respective services. Documents and data remain subject to their owners’ rights and terms. Access through the app grants no right to redistribute them.
+
+Beta testing
+TestFlight versions may change, expire or contain defects. Keep access to your official systems and do not rely on a beta copy as your only record. Report problems to support@ammteclab.com without including passwords or unnecessary personal information.
+
+Personal plans and sharing audiences
+Shared notes do not change an official roster or establish that someone is available. Future plans are shared immediately with selected recipients through Upcoming plans; they are not scheduled for later delivery. Confirm arrangements directly. Delivery, reminders, alarms, widgets and countdowns may be delayed or unavailable; do not rely on them for emergencies or safety-critical decisions.
+
+Trade adverts are visible to matching approved Board members, including people outside your Friends list. Recent eCrew access is not independent employment verification. Possible trade · subject to AIMS approval. The app never submits or approves an official trade. Optional contact links open independent messaging services. Recipients may keep information they have already seen; dismissal, revocation and deletion cannot recall those copies.
+
+Publisher and privacy contact
+Aldo Mendes Martins, operating under the AMM Tec Labs brand.
+Support and privacy requests: support@ammteclab.com.
+Updated 4 December 2026. Privacy and support: https://ammteclab.com/eroster/

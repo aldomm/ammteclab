@@ -1,0 +1,50 @@
+eRoster HKG & eTogether HKG — FAQ
+Updated 4 December 2026
+
+Who are the apps for?
+eRoster HKG is a personal companion for crew with authorized eCrew access. eTogether HKG lets invited family and friends view the roster dates shared with them and exchange private plans. eTogether does not need an airline login and does not join the Trade Board.
+
+Which features are available now?
+These pages describe the latest prepared apps. The shared-period, Upcoming plans, batch-message and display-privacy updates have been tested locally but are not yet published to TestFlight. Install the newest build offered to your group; both participants need updated apps for the complete shared-plan experience.
+
+Where do my eCrew credentials stay?
+After device authentication, such as Face ID, Touch ID or your device passcode, eRoster retrieves credentials securely stored in Apple’s Keychain and uses them to fill the eCrew login fields. It does not keep a separate persistent credential cache. Credentials remain protected in Keychain for future logins. The configured eCrew website receives them over HTTPS; the sharing service does not.
+
+Can a QR code be forwarded?
+Yes. Send invitations privately. Friends QR codes expire after 24 hours and each side controls its own sharing. A Trade Board invitation is single-use: anyone holding it could confirm Join first. Opening its link or installing the app does not use it up. If installation is needed, scan the same original invitation again before it expires.
+
+Who can see my Trade advert?
+Matching approved Trade Board members, including people outside your Friends list. Only advertised dates are shown. Only the owner sees the full respondent list; respondents see their own exchange. Contact details require approval for each person. Possible trade · subject to AIMS approval.
+
+Does the eCrew check prove employment or approve a trade?
+No. It confirms recent access to the configured eCrew site, not independent employment verification. Board membership is invitation-based, including eligible mutual crew friends. Posting/responding requires a recent access check; official trades must be requested by the users in AIMS/eCrew.
+
+How do I send the same plan to everyone?
+Open Plans → Message all allowed contacts. Adjust the recipients and date or inclusive date range before saving. Only contacts with existing note permission are eligible; batch opt-outs are respected. Each receives a private copy. Sent copies are not duplicated if you retry a partial send.
+
+Where is a plan for July 2027?
+Plans → Upcoming plans, in All, Sent or Received. Future plans are shared immediately with selected recipients, not scheduled for later delivery. They stay off the calendar until their starting month arrives. The calendar remains current month plus next only when a roster is available.
+
+Can I change or remove a plan?
+Open Upcoming plans or its calendar day. Edit or delete your sent copy; grouped sent batches can delete their listed copies together. Other people’s replies remain separate. Previously viewed copies and screenshots cannot be recalled.
+
+How do I stop a message staying on my roster?
+Choose Dismiss from my calendar. It hides that entry and badge for you, survives sender edits, and does not notify the sender. Restore it in Message preferences & hidden messages. Turning off Receive batch messages hides incoming tagged batches and rejects new ones; direct notes remain allowed. Older unmarked copies must be dismissed individually.
+
+What do the hearts, bubbles and flags mean?
+On the eRoster main calendar, hearts represent eTogether messages and bubbles represent crew-friend messages; counts include both directions. Trade Board flags show response status. Red means today/future unread, purple means read, and grey means past or closed as applicable. Shared-note previews show the row owner’s message; open it for responses.
+
+How do refresh and notifications work?
+Saved data appears first. Pull down in Friends & Family or Trade Board to refresh. While the relevant sharing views are active, live listeners receive changes; network, background and system limits can delay delivery. Trade reply alerts and Watch offers are optional. Personal shared notes are not a guaranteed background push-message service.
+
+Can I hide details outside the app?
+In eRoster Settings → Notifications & widgets, independently hide notification/alarm, Home Screen, Lock Screen and Watch complication details. Detailed display starts on. Alerts still arrive with generic text. App authentication is separate. The updated Watch must receive the setting; Apple controls display refresh and notification mirroring.
+
+What does the Watch countdown mean?
+It is time remaining until the next report, departure or arrival, not the scheduled event time. Larger displays also show scheduled and Zulu times. Add eRoster’s complication in the Watch face editor. Open both apps and use Watch Reload if duties are missing; confirm the latest Watch app is installed.
+
+Is optional usage reporting anonymous?
+Reports exclude names, roster contents, crew IDs, credentials, contacts and messages, but use a random installation code and provider network/security metadata. Reporting is not completely anonymous: delivery and security services also process technical information. In eRoster, reporting begins only after explicit agreement; eTogether reporting starts off. Settings lets you change the choice.
+
+How do I delete my data or get support?
+Roster deletion, Forget credentials and sharing-account deletion are separate actions. Delete cloud sharing through Friends management; private notes remain until deleted under the policy. Contact support@ammteclab.com with the app/build and steps, without passwords or unredacted crew details. See Privacy for retention, access and deletion limits.

@@ -1,5 +1,27 @@
 [
   {
+    "id": "display-privacy",
+    "title": "Choose what your screens reveal",
+    "group": "Latest features",
+    "summary": "Notifications, Home Screen widgets, Lock Screen widgets and Watch complications have independent detail controls. Current details remain visible until you change them.",
+    "steps": [
+      "Requires the supporting app update."
+    ],
+    "help": "presentation-privacy",
+    "image": "screenshots/display-privacy.png"
+  },
+  {
+    "id": "shared-periods",
+    "title": "One plan across several days",
+    "group": "Latest features",
+    "summary": "Fictional example of a joined message band. Future plans are available to sender and recipients in Upcoming plans. Calendar dates remain limited to the roster window.",
+    "steps": [
+      "Requires the supporting app update."
+    ],
+    "help": "shared-plans",
+    "image": "screenshots/shared-periods.png"
+  },
+  {
     "id": "roster",
     "title": "Your month, at a glance",
     "group": "Roster",
@@ -7,7 +29,7 @@
     "steps": [
       "Saved opening months appear first; remaining history loads afterward. Return from another app to the same position on the same day. Swipe across dates; the month header follows the visible month.",
       "Tap a flight number for details, or a purple report time for an FDP scenario.",
-      "Build 20: the monthly header uses the website Block Hours total. Daily FLT counts numeric flight identifiers only; HQ1/RE09 remain duties. Numeric return-to-origin flights still count.",
+      "the monthly header uses the website Block Hours total. Daily FLT counts numeric flight identifiers only; HQ1/RE09 remain duties. Numeric return-to-origin flights still count.",
       "Read each day’s FLT footer. Overnight sectors count in full on their arrival date. Gate sits below report, registration below [aircraft type], and hotel names wrap without a leading Rest or slash suffix. Pinch to read tiny labels; actual-time digits stay normal size."
     ],
     "help": "matrix",
@@ -105,19 +127,6 @@
     "image": "screenshots/duty.webp"
   },
   {
-    "id": "airport",
-    "title": "Airport reminders, one tap away",
-    "group": "Flight & duty",
-    "summary": "Compact public airport facts and available procedure reminders.",
-    "steps": [
-      "Tap the origin or destination airport code on a flight card.",
-      "Switch between departure and arrival information.",
-      "Use these dated reminders to locate official information, never as current operational procedures."
-    ],
-    "help": "details",
-    "image": "screenshots/airport.webp"
-  },
-  {
     "id": "weather",
     "title": "Read the full weather report",
     "group": "Flight & duty",
@@ -186,11 +195,11 @@
     "id": "friends",
     "title": "Find time together",
     "group": "Sharing",
-    "summary": "A minimal shared roster, with names and your own row kept visible.",
+    "summary": "See shared roster dates and private plans together. Saved data appears first; live changes arrive while connected.",
     "steps": [
-      "Pair through mutual QR sharing; scan with the camera or select a QR image.",
-      "Scroll across dates and down people. Tap multiple dates to highlight columns.",
-      "Edit nicknames locally, or stop sharing with a selected friend. Checks run once per app launch or on Refresh."
+      "Exchange sharing QR codes and approve the audience.",
+      "Pull down to refresh; use Settings to reorder people or filter eTogether and crew friends.",
+      "Open Plans for one-day messages, periods, private batches and Upcoming plans."
     ],
     "help": "friends",
     "image": "screenshots/friends.webp"
@@ -256,7 +265,7 @@
       "Default View offers current/next month, full history or today onward. Save and Sync downloads current/next month and applies that view. Website & login is separate.",
       "Pull for today’s reporting duties, farther through the next day off, or deepest for current + next month. Release to start; retract to shorten the scope.",
       "Use Download Past Rosters for a selected month or the past 12 months. Next month appears only when available.",
-      "Build 20: Today Only also refreshes affected saved monthly summaries without downloading every duty detail. Previous totals retain their date if that request fails."
+      "Today Only also refreshes affected saved monthly summaries without downloading every duty detail. Previous totals retain their date if that request fails."
     ],
     "help": "sync",
     "image": "screenshots/settings.webp"

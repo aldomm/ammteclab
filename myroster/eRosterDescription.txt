@@ -1,0 +1,18 @@
+eRoster HKG
+Your personal eCrew roster companion for iPhone, iPad and Apple Watch.
+
+Save authorized roster downloads for offline viewing, compare changes and review flight/duty details, rolling hours and training expiries. Retrieve past months from a chosen start month without duplicating saved periods. Weather and Open-Meteo arrival forecasts are supplementary information, not operational briefings.
+
+Set report reminders or, on supported iOS 26 devices, choose an AlarmKit alarm with permission. Watch complications and iPhone Home Screen/Lock Screen widgets show the next report, departure or arrival countdown. Larger widgets add duty and weather detail. Countdown and scheduled times are labelled separately.
+
+Share all or selected roster dates with Friends & Family. Exchange private notes with eRoster and eTogether contacts who allow them. Send separate private batch copies, create multi-day plans and browse upcoming sent/received plans beyond published rosters. Dismiss unwanted messages privately, restore them later, or turn off incoming tagged batch messages.
+
+The optional Trade Board helps eligible members discover possible exchanges, including members outside their Friends list. Post flights, standby or days off in adjacent blocks, choose conditions and respond with structured offers. Replies and contact approvals are per respondent. Optional reply and watched-offer alerts help you follow activity. Possible trade · subject to AIMS approval. Users submit all trades themselves through official channels.
+
+Protect the app with device authentication. Separate controls hide details in notifications, Home Screen widgets, Lock Screen widgets and Watch complications; current detailed display stays on until changed. Share usage statistics only if you choose to. Read the short audience explanations before sharing; recipients may retain information already viewed.
+
+After device authentication, such as Face ID, Touch ID or your device passcode, eRoster retrieves credentials securely stored in Apple’s Keychain and uses them to fill the eCrew login fields. It does not keep a separate persistent credential cache. Credentials remain protected in Keychain for future logins.
+
+CrewLounge PILOTLOG and LogTen Pro export assistants, roster PDF sharing and backups are available on request. External apps and exported files follow their own privacy practices.
+
+Independent software by AMM Tec Labs. Not an official airline app or an operational aviation tool. Confirm duties, reporting times and requirements with official sources. Features depend on the installed build and device. Support: support@ammteclab.com.
