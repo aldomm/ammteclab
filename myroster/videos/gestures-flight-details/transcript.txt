@@ -1,0 +1,17 @@
+Here’s how to move around your eRoster.
+
+Swipe sideways through the days. Rotate your iPhone to see more columns.
+
+Pinch with two fingers to enlarge small text. Pan with two fingers, then release to snap back.
+
+Double-tap the matrix to return to today.
+
+Tap a purple report time for the Standard Flight Duty Period calculation. It’s a reference, not an operational approval.
+
+Tap the information button for period totals and rolling calculations.
+
+Tap a blue flight number for flight details: local and Zulu times, duration, aircraft, passengers and crew when available.
+
+Swipe between flights in the same duty. These details reflect your last roster sync.
+
+Open Help and gestures in Settings whenever you need a reminder.

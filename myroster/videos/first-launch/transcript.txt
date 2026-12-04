@@ -1,0 +1,17 @@
+Install eRoster from your TestFlight invitation, then open the app.
+
+Read the usage notices and choose whether to share usage statistics. Both choices give you the same app features.
+
+Enter your authorised eCrew website, crew ID and password. Tap Save and Sync. Credentials are stored securely in Apple’s Keychain.
+
+In Settings, you can require Face ID, Touch ID or your device passcode.
+
+The first sync downloads the current month and next month when published. Keep eRoster open until it finishes.
+
+For a quick update, pull down to Today’s Duties. Complete overnight duties are included.
+
+Pull farther to update through your next day off.
+
+Pull deepest for Current plus Next month. Release to start, or ease back before the first threshold to cancel.
+
+Your saved roster is ready offline. Always confirm duties through official sources.

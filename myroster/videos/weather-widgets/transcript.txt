@@ -1,0 +1,17 @@
+Keep useful details close, in the app and at a glance.
+
+Civil weather comes from Open-Meteo. Tap a forecast for its forecast hour, retrieval time and source.
+
+TAF excerpts match departure at the origin and arrival at the destination. They supplement your official briefing.
+
+Each flight stops updating weather at departure. After the duty, you see its last saved pre-departure record, with timestamps.
+
+No earlier download means no saved weather. A later report won’t fill the gap.
+
+Add eRoster from your iPhone’s Home Screen widget gallery. Larger widgets show more duty details. Lock Screen widgets are available too.
+
+On Apple Watch, install eRoster from the Watch app on iPhone, then add its complication in the watch face editor.
+
+The large number is time remaining: report, departure, arrival, then the next duty. It is not the scheduled clock time.
+
+Sync after roster changes. Choose which details appear in Settings, Notifications and widgets.
