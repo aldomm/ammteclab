@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 110,
+  "build": 114,
   "available": true,
-  "releasedAt": "2026-12-05T06:36:00Z",
+  "releasedAt": "2026-12-05T16:40:04Z",
   "minimumOS": "17.0",
-  "summary": "Update eRoster in TestFlight for an accessible full-width menu, easier export setup and the optional eLogbook connection. eLogbook is a separate TestFlight app and may still await approval. Tap Open TestFlight, then Update."
+  "summary": "Try one-to-one Trade Board offers with matching duties, days off, requirements and preferences. Tap Open TestFlight, then Update."
 }
