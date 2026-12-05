@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 106,
+  "build": 110,
   "available": true,
-  "releasedAt": "2026-12-04T10:48:10Z",
+  "releasedAt": "2026-12-05T06:36:00Z",
   "minimumOS": "17.0",
-  "summary": "Update eRoster in TestFlight for private multi-day and future plans, privacy controls, Trade Board improvements and optional app tips. Tap Open TestFlight, then Update. Your saved rosters stay safe."
+  "summary": "Update eRoster in TestFlight for an accessible full-width menu, easier export setup and the optional eLogbook connection. eLogbook is a separate TestFlight app and may still await approval. Tap Open TestFlight, then Update."
 }
