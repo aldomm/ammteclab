@@ -1,0 +1,13 @@
+Emma wants Alex to see when she’s free for dinner. In eTogether, open Plans and choose My schedule, add or import.
+
+Tap Import from iPhone Calendar. Allow full calendar access when asked, then choose just the events you want to share.
+
+Emma picks tennis practice and leaves her appointment private. She turns on Keep selected events in sync.
+
+Tap Review selected entries. Check the date, time and title, then tap Post to my connections.
+
+Practice moved to five? Change it in iPhone Calendar. When eTogether refreshes, the same post updates. Delete the event and it clears.
+
+Alex has invited Emma to dinner. Open his day and tap I can join.
+
+The checkmark confirms her answer. Alex can see it in their shared notes.
