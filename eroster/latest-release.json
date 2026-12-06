@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 120,
+  "build": 122,
   "available": true,
-  "releasedAt": "2026-12-06T04:21:18Z",
+  "releasedAt": "2026-12-06T04:58:14Z",
   "minimumOS": "17.0",
-  "summary": "Soft Lavender icons and controls across eRoster, widgets and Watch complications. Open Settings to connect to eLogbook HKG."
+  "summary": "Help & gestures now uses current eRoster screens with numbered pointers for the roster, Friends & Family, weather and logbook exports."
 }
