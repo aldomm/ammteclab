@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.eSalaryHKG",
   "version": "1.0",
-  "build": 33,
+  "build": 39,
   "available": true,
   "minimumOS": "17.0",
-  "summary": "Fixes missing payslip example images in the interactive settings help."
+  "summary": "Soft Lavender Payday calendar icon and controls, with refreshed illustrated payslip help."
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 116,
+  "build": 120,
   "available": true,
-  "releasedAt": "2026-12-06T01:18:12Z",
+  "releasedAt": "2026-12-06T04:21:18Z",
   "minimumOS": "17.0",
-  "summary": "eLogbook HKG is now on TestFlight. Open Settings \u2192 Sharing & exports \u2192 eLogbook HKG to install it. Build 116 is for external testers."
+  "summary": "Soft Lavender icons and controls across eRoster, widgets and Watch complications. Open Settings to connect to eLogbook HKG."
 }
