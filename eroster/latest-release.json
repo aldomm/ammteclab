@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 114,
+  "build": 116,
   "available": true,
-  "releasedAt": "2026-12-05T16:40:04Z",
+  "releasedAt": "2026-12-06T01:18:12Z",
   "minimumOS": "17.0",
-  "summary": "Try one-to-one Trade Board offers with matching duties, days off, requirements and preferences. Tap Open TestFlight, then Update."
+  "summary": "eLogbook HKG is now on TestFlight. Open Settings \u2192 Sharing & exports \u2192 eLogbook HKG to install it. Build 116 is for external testers."
 }
