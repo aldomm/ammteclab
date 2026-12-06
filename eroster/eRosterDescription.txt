@@ -18,3 +18,5 @@ CrewLounge PILOTLOG and LogTen Pro export assistants, roster PDF sharing and bac
 Independent software by AMM Tec Labs. Not an official airline app or an operational aviation tool. Confirm duties, reporting times and requirements with official sources. Features depend on the installed build and device. Support: support@ammteclab.com.
 
 Optional feature tips help you discover the app after syncing, with a complete list in Settings. A one-time introduction links to eTogether HKG for family and friends.
+
+Look for the white aircraft inside a Soft Lavender calendar. Earlier builds may have a different icon.

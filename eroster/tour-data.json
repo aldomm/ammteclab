@@ -28,7 +28,7 @@
     "summary": "A compact matrix that keeps the whole duty readable. Busy days resize independently; portrait shows compact full/day sync stamps and landscape hides the footer. Tiny gate/registration labels and wrapped hotel names remain. This matrix screenshot illustrates the earlier layout; the latest build uses the compact sync stamps described here.",
     "steps": [
       "Saved opening months appear first; remaining history loads afterward. Return from another app to the same position on the same day. Swipe across dates; the month header follows the visible month.",
-      "Tap a flight number for details, or a purple report time for an FDP scenario.",
+      "Tap a flight number for details, or a lavender report time for an FDP scenario.",
       "the monthly header uses the website Block Hours total. Daily FLT counts numeric flight identifiers only; HQ1/RE09 remain duties. Numeric return-to-origin flights still count.",
       "Read each day’s FLT footer. Overnight sectors count in full on their arrival date. Gate sits below report, registration below [aircraft type], and hotel names wrap without a leading Rest or slash suffix. Pinch to read tiny labels; actual-time digits stay normal size."
     ],
@@ -158,7 +158,7 @@
     "group": "Planning",
     "summary": "The report and arrival wheels show the time gap to a table-based endpoint.",
     "steps": [
-      "Tap a purple report time in the roster.",
+      "Tap a lavender report time in the roster.",
       "Adjust report or arrival using the wheels; toggle LOCAL/UTC for reference.",
       "Add one sector for a scenario, then RESET TIMES TO ROSTER to clear all overrides. HKCAD Table A only."
     ],

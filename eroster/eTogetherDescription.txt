@@ -10,3 +10,5 @@ Edit or delete your sent plans if arrangements change. Privately dismiss receive
 Protect access with Face ID, Touch ID or your device passcode. Optional aggregate usage reporting starts off and can be changed in Settings. Shared entries may contain personal information; only include what you are comfortable sharing and remember that recipients can save copies.
 
 An independent personal-planning companion by AMM Tec Labs. It does not update an official crew roster, guarantee availability, or provide emergency messaging. Not an airline login, flight-operations or Trade Board app. Support: support@ammteclab.com.
+
+Look for the pale heart inside a Soft Lavender calendar. Earlier builds may have a different icon.
