@@ -25,7 +25,7 @@
     "id": "roster",
     "title": "Your month, at a glance",
     "group": "Roster",
-    "summary": "A compact matrix that keeps the whole duty readable. Busy days resize independently; portrait shows compact full/day sync stamps and landscape hides the footer. Tiny gate/registration labels and wrapped hotel names remain. This matrix screenshot illustrates the earlier layout; the latest build uses the compact sync stamps described here.",
+    "summary": "A compact matrix that keeps the whole duty readable. Busy days resize independently; portrait shows compact full/day sync stamps and landscape hides the footer. Tiny gate/registration labels and wrapped hotel names remain.",
     "steps": [
       "Saved opening months appear first; remaining history loads afterward. Return from another app to the same position on the same day. Swipe across dates; the month header follows the visible month.",
       "Tap a flight number for details, or a lavender report time for an FDP scenario.",
@@ -236,9 +236,9 @@
     "group": "Sharing",
     "summary": "Prepare a compatible CSV and inspect the import preview.",
     "steps": [
-      "Set the airline’s two-character code in Settings.",
-      "Choose the date range and prepare the PILOTLOG export.",
-      "Use PILOTLOG’s Import Wizard. Review inferred roles, instrument time, night estimates and assumed landings."
+      "Enter your two-character company prefix in the export form.",
+      "Select a date range or use all saved dates, then tap Prepare CSV.",
+      "Review the export assumptions and the destination app’s import preview."
     ],
     "help": "logbooks",
     "image": "screenshots/pilotlog.webp"
@@ -249,9 +249,9 @@
     "group": "Sharing",
     "summary": "A separate export format with the same reviewable roster fields.",
     "steps": [
-      "Choose Export to LogTen Pro in Settings.",
-      "On LogTen for Mac, use File → Import from File → Flights.",
-      "Check field mappings and automatic recalculation settings. A roster export is not a verified logbook."
+      "Enter your two-character company prefix in the export form.",
+      "Select a date range or use all saved dates, then tap Prepare CSV.",
+      "Review the export assumptions and the destination app’s import preview."
     ],
     "help": "logbooks",
     "image": "screenshots/logten.webp"
