@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 122,
+  "build": 132,
   "available": true,
-  "releasedAt": "2026-12-06T04:58:14Z",
+  "releasedAt": "2026-12-07T06:11:31Z",
   "minimumOS": "17.0",
-  "summary": "Help & gestures now uses current eRoster screens with numbered pointers for the roster, Friends & Family, weather and logbook exports."
+  "summary": "Airport weather now flags engine guidance at +3 °C or colder with low visibility or precipitation. Try the ISA−15 cold altitude worksheet offline."
 }
