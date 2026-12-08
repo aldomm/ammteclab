@@ -1,0 +1,2 @@
+633a9e04d7ee95cb0a4728df99940ed007ade1776de55e843d62fb87f5dd0736  XPPanelsBridge-mac.zip
+2ddf60f3d1d6b3096c607f6915b893c6271e8eafe2d8dc67259a99408d270f5c  XPPanelsBridge-win-x64.zip
