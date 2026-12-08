@@ -1,20 +1,15 @@
-XPPanelsBridge for XPPanels on iPhone and iPad
-Packages dated 7 December 2026. Files copied unchanged from dist-momentary.
+XPPanelsBridge — C172 held START update (2026-12-08)
 
-Mac: macOS 11+, universal arm64/x86_64.
-Windows: Windows 10/11 x64. Cross-built; live Windows/X-Plane verification remains separate.
-X-Plane API target: 11.10+ and 12. Aircraft commands/datarefs depend on your aircraft.
+INSTALL
+Extract XPPanelsBridge into X-Plane/Resources/plugins, replacing the previous bridge. Restart X-Plane.
+Requires X-Plane 11.10 or later. Mac: universal Intel/Apple Silicon, macOS 11+. Windows: x64.
+In XPPanels use your simulator computer IP, Custom JSON (plugin), UDP port 49001.
+Allow X-Plane UDP traffic on your trusted local network. Keep only one copy of the bridge installed.
 
-Quit X-Plane, extract the ZIP, and copy the whole XPPanelsBridge folder into
-X-Plane/Resources/plugins/. Keep the mac_x64 or win_x64 subfolder intact.
-Restart X-Plane and check Plugins > Plugin Admin.
+START
+Hold the ignition in START. It stays engaged while your finger is down, even if your finger drifts away.
+Release the gesture to stop cranking and return to BOTH. Fuel selection is not spring loaded.
+The app renews a short command lease while held. Lost connection stops the hold after approximately 850 ms.
 
-On the iPad/iPhone, use your computer's LAN IP, Custom JSON (plugin), and
-Port Sending to X-Plane 49001. Tap Apply & Reconnect.
-Native UDP controls can use port 49000 without this plugin.
-
-This is the bridge plugin, not a standalone display-streaming companion.
-These packages are not the Quest or Vision Pro companion installers.
-
-Help: https://ammteclab.com/xppanels/
-Support: support@ammteclab.com
+VALIDATION
+Mac universal build and bridge renewal/release/expiry tests passed. Windows DLL architecture, imports and entry points verified; Windows runtime not tested here.
