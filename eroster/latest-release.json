@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 132,
+  "build": 141,
   "available": true,
-  "releasedAt": "2026-12-07T06:11:31Z",
+  "releasedAt": "2026-12-08T14:11:33Z",
   "minimumOS": "17.0",
-  "summary": "Airport weather now flags engine guidance at +3 °C or colder with low visibility or precipitation. Try the ISA−15 cold altitude worksheet offline."
+  "summary": "Try the new Cabin Crew setup, overnight duty navigation, and minute countdowns on iPhone widgets and Apple Watch complications."
 }
