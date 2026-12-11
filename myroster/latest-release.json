@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 141,
+  "build": 156,
   "available": true,
-  "releasedAt": "2026-12-08T14:11:33Z",
+  "releasedAt": "2026-12-11T10:27:42Z",
   "minimumOS": "17.0",
-  "summary": "Try the new Cabin Crew setup, overnight duty navigation, and minute countdowns on iPhone widgets and Apple Watch complications."
+  "summary": "Choose how duty reminders follow report changes. Try the updated Apple Watch countdown layout and cockpit ATIS links."
 }
