@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 156,
+  "build": 158,
   "available": true,
-  "releasedAt": "2026-12-11T10:27:42Z",
+  "releasedAt": "2026-12-12T10:40:23Z",
   "minimumOS": "17.0",
-  "summary": "Choose how duty reminders follow report changes. Try the updated Apple Watch countdown layout and cockpit ATIS links."
+  "summary": "Widgets and Apple Watch now count down to ground duties, simulator sessions and standby. Open eRoster once after updating to refresh your duties."
 }
