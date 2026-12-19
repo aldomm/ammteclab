@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "bundleID": "com.aldoapps.myRoster",
   "version": "1.0",
-  "build": 158,
+  "build": 166,
   "available": true,
-  "releasedAt": "2026-12-12T10:40:23Z",
+  "releasedAt": "2026-12-19T15:48:24Z",
   "minimumOS": "17.0",
-  "summary": "Widgets and Apple Watch now count down to ground duties, simulator sessions and standby. Open eRoster once after updating to refresh your duties."
+  "summary": "Update for one-scan Friends, separate Trade Board invitations, clearer overnight duties and guided eLogbook setup. Update eTogether for one-scan pairing too."
 }
