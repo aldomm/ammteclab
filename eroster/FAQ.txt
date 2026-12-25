@@ -1,28 +1,40 @@
 eRoster HKG & eTogether HKG — FAQ
-Updated 4 December 2026
+Updated 25 December 2026
 
 Who are the apps for?
-eRoster HKG is a personal companion for crew with authorized eCrew access. eTogether HKG lets invited family and friends view the roster dates shared with them and exchange private plans. eTogether does not need an airline login and does not join the Trade Board.
+eRoster HKG helps crew with authorized eCrew access review their duties. eTogether HKG lets family and friends share schedules, send private invitations and see shared roster dates. It works without an airline login. Trade Board is only available in eRoster.
 
-Which features are available now?
-These pages describe the latest prepared apps. The shared-period, Upcoming plans, batch-message and display-privacy updates have been tested locally but are not yet published to TestFlight. Install the newest build offered to your group; both participants need updated apps for the complete shared-plan experience.
+Which features can I use?
+Features depend on the installed version, crew view, device and sharing permissions. For shared schedules and invitations, both people should use compatible versions. Existing testers can check TestFlight for updates available to their group.
 
 Where do my eCrew credentials stay?
 After device authentication, such as Face ID, Touch ID or your device passcode, eRoster retrieves credentials securely stored in Apple’s Keychain and uses them to fill the eCrew login fields. It does not keep a separate persistent credential cache. Credentials remain protected in Keychain for future logins. The configured eCrew website receives them over HTTPS; the sharing service does not.
 
-Can a QR code be forwarded?
-Yes. Send invitations privately. Friends QR codes expire after 24 hours and each side controls its own sharing. A Trade Board invitation is single-use: anyone holding it could confirm Join first. Opening its link or installing the app does not use it up. If installation is needed, scan the same original invitation again before it expires.
+Why has eRoster paused sign-in?
+Automatic sign-in pauses if eCrew rejects a login, requests a password change or warns about an account lock or final attempt. If locked or on your last attempt, contact crew IT before trying again. Complete any required password change on the official eCrew site. Once you have confirmed access and any wait has ended, open Settings → Website & login, update your details, select I’ve confirmed my eCrew access and tap Save and Sync.
 
-Who can see my Trade advert?
-Matching approved Trade Board members, including people outside your Friends list. Only advertised dates are shown. Only the owner sees the full respondent list; respondents see their own exchange. Contact details require approval for each person. Possible trade · subject to AIMS approval.
+Where are the airport tools?
+Choose Cockpit Crew under Settings → Flight details. Open a flight and tap an airport code. Runways & wind appears where a diagram is available. Weather considerations includes the cold altitude worksheet when flight-time review is available. Verify all information using official sources.
+
+Who can see my eTogether schedule?
+All current and future sharing connections can see the dates, titles and times you post. For a private invitation, use Add family event and choose recipients. Each person can respond privately.
+
+Do I have to share my entire calendar?
+No. Choose individual events and review them before posting. A linked iPhone Calendar event can follow edits, moves and deletions. Remove a link under Linked calendar events to take it off the schedule while keeping the original in Calendar. You can also enter plans manually or import an .ics file without Calendar access.
+
+How should I share a QR code?
+Friends & Family codes are single-use and expire after 24 hours. Show QR in person connects the first person who accepts. Never forward it. To send a code privately, choose Share QR with approval and check the person under Invitations. Trade Board invitations are separate and can be claimed by one eligible person. Keep the private link until joining is complete.
+
+Who can see my trade advert?
+Matching approved members with the same rank and eCrew service can see your advert, including people outside your Friends list. New pilot adverts can reach other block-hour bands. Each pilot must stay within their own monthly limits. Only advertised dates appear. Only the owner sees the full respondent list. Contact sharing requires approval for each person.
 
 Does the eCrew check prove employment or approve a trade?
-No. It confirms recent access to the configured eCrew site, not independent employment verification. Board membership is invitation-based, including eligible mutual crew friends. Posting/responding requires a recent access check; official trades must be requested by the users in AIMS/eCrew.
+No. It confirms recent access to the configured eCrew site. New members need a private Trade Board invitation and an eCrew access check on the same service within 24 hours. Friends & Family cannot grant membership. Posting or responding requires recent access. Submit the official trade request yourself in AIMS/eCrew.
 
 How do I send the same plan to everyone?
 Open Plans → Message all allowed contacts. Adjust the recipients and date or inclusive date range before saving. Only contacts with existing note permission are eligible; batch opt-outs are respected. Each receives a private copy. Sent copies are not duplicated if you retry a partial send.
 
-Where is a plan for July 2027?
+Where can I find plans beyond the published roster?
 Plans → Upcoming plans, in All, Sent or Received. Future plans are shared immediately with selected recipients, not scheduled for later delivery. They stay off the calendar until their starting month arrives. The calendar remains current month plus next only when a roster is available.
 
 Can I change or remove a plan?
@@ -34,14 +46,14 @@ Choose Dismiss from my calendar. It hides that entry and badge for you, survives
 What do the hearts, bubbles and flags mean?
 On the eRoster main calendar, hearts represent eTogether messages and bubbles represent crew-friend messages; counts include both directions. Trade Board flags show response status. Red means today/future unread, purple means read, and grey means past or closed as applicable. Shared-note previews show the row owner’s message; open it for responses.
 
-How do refresh and notifications work?
-Saved data appears first. Pull down in Friends & Family or Trade Board to refresh. While the relevant sharing views are active, live listeners receive changes; network, background and system limits can delay delivery. Trade reply alerts and Watch offers are optional. Personal shared notes are not a guaranteed background push-message service.
+When do shared schedules and notes refresh?
+Pull down to refresh the calendar. Saved rosters appear first. Shared messages and read status update while the app is open and connected. Trade reply alerts and Watch offers are optional. New private notes do not trigger a push notification.
 
 Can I hide details outside the app?
 In eRoster Settings → Notifications & widgets, independently hide notification/alarm, Home Screen, Lock Screen and Watch complication details. Detailed display starts on. Alerts still arrive with generic text. App authentication is separate. The updated Watch must receive the setting; Apple controls display refresh and notification mirroring.
 
 What does the Watch countdown mean?
-It is time remaining until the next report, departure or arrival, not the scheduled event time. Larger displays also show scheduled and Zulu times. Add eRoster’s complication in the Watch face editor. Open both apps and use Watch Reload if duties are missing; confirm the latest Watch app is installed.
+It shows time remaining until the next report, departure or arrival. Ground duties, simulator sessions and standby count down to report or start and then to duty end. Complications show minutes and <1m in the final minute. Open eRoster on the Watch for seconds. If duties are missing, sync your iPhone and open both apps.
 
 Is optional usage reporting anonymous?
 Reports exclude names, roster contents, crew IDs, credentials, contacts and messages, but use a random installation code and provider network/security metadata. Reporting is not completely anonymous: delivery and security services also process technical information. In eRoster, reporting begins only after explicit agreement; eTogether reporting starts off. Settings lets you change the choice.
@@ -49,5 +61,11 @@ Reports exclude names, roster contents, crew IDs, credentials, contacts and mess
 How do I delete my data or get support?
 Roster deletion, Forget credentials and sharing-account deletion are separate actions. Delete cloud sharing through Friends management; private notes remain until deleted under the policy. Contact support@ammteclab.com with the app/build and steps, without passwords or unredacted crew details. See Privacy for retention, access and deletion limits.
 
-Can I switch off tips or find the eTogether download again?
-Open Settings → App tips → All tips & preferences. Automatic tips start on, show at most one per successful sync and do not repeat. The full list stays available when tips are off. Settings → eTogether HKG keeps the TestFlight download link, even after you dismiss the one-time invitation.
+Can I turn off automatic tips?
+Yes. Open Settings → App tips → All tips & preferences. You can still browse the full list and find eTogether HKG in Settings.
+
+How do I send completed flights to eLogbook?
+In Cockpit Crew view, open Settings → eLogbook connection → Set up and sync your first flights. Review the completed flights, choose your roles and approve the transfer on this device. Expiry dates are optional. Turning sharing off keeps previously imported logbook records.
+
+Can I move to another iPhone without pairing again?
+Open Settings → Move to a new iPhone on both phones. Start on the new phone with an empty sharing profile. Compare the codes before sending the encrypted file. After the restore, finish on the old phone. Sign in to eCrew separately for the next sync.

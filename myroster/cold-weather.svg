@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 149 472 587" font-family="system-ui, sans-serif" role="img"><title>Arrival weather review at ICN · illustrative example</title>
+<rect x="34.0" y="149.0" width="472.0" height="587.0" rx="32.0" fill="#08090F"/>
+<text x="270.0" y="198.82" font-size="23.0" font-weight="650" text-anchor="middle" fill="#FAF9FF">Flight details</text>
+<rect x="52.0" y="226.0" width="436.0" height="203.0" rx="20.0" fill="#15151F"/>
+<text x="161.0" y="292.24" font-size="36.0" font-weight="650" text-anchor="middle" fill="#E1C8FF">HKG</text>
+<text x="161.0" y="327.44" font-size="16.0" font-weight="650" text-anchor="middle" fill="#A7B0CB">DEP · LOCAL</text>
+<text x="161.0" y="370.56" font-size="34.0" font-weight="650" text-anchor="middle" fill="#FAF9FF">21:05</text>
+<text x="161.0" y="403.12" font-size="18.0" font-weight="450" text-anchor="middle" fill="#A7B0CB">13:05 Z</text>
+<text x="378.0" y="292.24" font-size="36.0" font-weight="650" text-anchor="middle" fill="#E1C8FF">ICN</text>
+<text x="378.0" y="327.44" font-size="16.0" font-weight="650" text-anchor="middle" fill="#A7B0CB">ARR · LOCAL</text>
+<text x="378.0" y="370.56" font-size="34.0" font-weight="650" text-anchor="middle" fill="#FAF9FF">01:30</text>
+<text x="378.0" y="403.12" font-size="18.0" font-weight="450" text-anchor="middle" fill="#A7B0CB">16:30 Z</text>
+<path d="M244.0 280.0L295.0 280.0" stroke="#A7B0CB" stroke-width="2.0"/>
+<path d="M287.0 273.0L295.0 280.0" stroke="#A7B0CB" stroke-width="2.0"/>
+<path d="M287.0 287.0L295.0 280.0" stroke="#A7B0CB" stroke-width="2.0"/>
+<rect x="52.0" y="450.0" width="436.0" height="264.0" rx="20.0" fill="#2B1B11"/>
+<text x="86.0" y="501.5" font-size="25.0" font-weight="650" text-anchor="start" fill="#FAF9FF">Arrival weather · ICN</text>
+<text x="86.0" y="537.46" font-size="19.0" font-weight="450" text-anchor="start" fill="#FAF9FF">Flight 16:30 Z   ·   Hourly model</text>
+<text x="92.0" y="594.14" font-size="21.0" font-weight="650" text-anchor="start" fill="#FFAC68">Cold altitude correction review</text>
+<text x="92.0" y="626.12" font-size="18.0" font-weight="450" text-anchor="start" fill="#FFAC68">−0.5 °C   ·   Field elevation 23 ft MSL</text>
+<text x="92.0" y="677.14" font-size="21.0" font-weight="650" text-anchor="start" fill="#85C8FF">Estimate altitude correction  ›</text>
+</svg>

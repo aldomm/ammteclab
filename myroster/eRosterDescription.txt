@@ -1,22 +1,38 @@
 eRoster HKG
 Your personal eCrew roster companion for iPhone, iPad and Apple Watch.
 
-Save authorized roster downloads for offline viewing, compare changes and review flight/duty details, rolling hours and training expiries. Retrieve past months from a chosen start month without duplicating saved periods. Weather and Open-Meteo arrival forecasts are supplementary information, not operational briefings.
+Your next duty
 
-Set report reminders or, on supported iOS 26 devices, choose an AlarmKit alarm with permission. Watch complications and iPhone Home Screen/Lock Screen widgets show the next report, departure or arrival countdown. Larger widgets add duty and weather detail. Countdown and scheduled times are labelled separately.
+Use your authorized eCrew account to save rosters for offline viewing. Choose Cockpit Crew or Cabin Crew at setup. To explore fictional duties without signing in, open Settings → Open demo.
 
-Share all or selected roster dates with Friends & Family. Exchange private notes with eRoster and eTogether contacts who allow them. Send separate private batch copies, create multi-day plans and browse upcoming sent/received plans beyond published rosters. Dismiss unwanted messages privately, restore them later, or turn off incoming tagged batch messages.
+Compare your latest roster with the original, review training expiries and check rolling hours. A short pull refreshes today’s duties. Pull farther to include the next day off, or farther still for the current month and next month when published. Download Past Rosters can extend your history back to a selected month.
 
-The optional Trade Board helps eligible members discover possible exchanges, including members outside their Friends list. Post flights, standby or days off in adjacent blocks, choose conditions and respond with structured offers. Replies and contact approvals are per respondent. Optional reply and watched-offer alerts help you follow activity. Possible trade · subject to AIMS approval. Users submit all trades themselves through official channels.
+Report reminders and countdowns
 
-Protect the app with device authentication. Separate controls hide details in notifications, Home Screen widgets, Lock Screen widgets and Watch complications; current detailed display stays on until changed. Share usage statistics only if you choose to. Read the short audience explanations before sharing; recipients may retain information already viewed.
+Set a notification for one report or a rule for future duties. On supported devices with iOS 26 or later you can choose an alarm. If a report time changes, you can keep a one-off reminder at its original time or move it with the report.
 
-After device authentication, such as Face ID, Touch ID or your device passcode, eRoster retrieves credentials securely stored in Apple’s Keychain and uses them to fill the eCrew login fields. It does not keep a separate persistent credential cache. Credentials remain protected in Keychain for future logins.
+See time remaining on Apple Watch and iPhone Home Screen and Lock Screen widgets. For flights, follow report, departure and arrival. Ground duties, simulator sessions and standby count down to report or start, then duty end. Choose which details appear on each display in Settings → Notifications & widgets.
 
-CrewLounge PILOTLOG and LogTen Pro export assistants, roster PDF sharing and backups are available on request. External apps and exported files follow their own privacy practices.
+Flight details and airport weather
 
-Independent software by AMM Tec Labs. Not an official airline app or an operational aviation tool. Confirm duties, reporting times and requirements with official sources. Features depend on the installed build and device. Support: support@ammteclab.com.
+Tap a flight number for local and UTC times, aircraft, gate and crew information when available. Swipe to another sector in the same duty. Open-Meteo provides supplementary civil forecasts. Each flight keeps its last saved pre-departure weather.
 
-Optional feature tips help you discover the app after syncing, with a complete list in Settings. A one-time introduction links to eTogether HKG for family and friends.
+In Cockpit Crew view, tap an airport code to add personal notes or open Runways & wind. Choose a runway end and a matching TAF wind or gust, or try a manual estimate where available. Weather considerations shows what triggered each alert and can open a cold altitude worksheet. Check all information against official sources. Diagrams do not indicate runway assignments or temporary closures.
 
-Look for the white aircraft inside a Soft Lavender calendar. Earlier builds may have a different icon.
+Friends, family and possible trades
+
+Use one QR code to connect with another eRoster or eTogether user. For remote pairing, choose Share QR with approval and confirm the person in Invitations. New contacts initially see all available roster dates. Review Shared roster dates to limit what you share. Send private plans and see replies in Upcoming plans.
+
+The optional Trade Board requires a separate private invitation and recent eCrew access. Offer a flight duty, linked trip, standby or day off. Set required conditions and preferences, watch for matches and respond privately. Confirm contact sharing separately for each respondent. Possible trade · subject to AIMS approval. Submit any request yourself through official channels.
+
+After duty
+
+In Cockpit Crew view, connect eLogbook HKG on the same device to review completed flights, choose your roles and approve the transfer. Qualification and medical-expiry sharing is optional. You can also export reviewed CSV files for CrewLounge PILOTLOG or LogTen Pro, share a roster PDF or save a roster backup.
+
+Changing phones? Open Settings → Move to a new iPhone on both devices. The encrypted transfer can carry saved rosters, comparison originals, sharing connections, existing Trade Board membership and optional logbooks.
+
+Privacy and support
+
+Protect the app with device authentication. After authentication, eRoster uses your saved Crew ID and password from this device’s Keychain to sign in to your configured eCrew website. Usage reporting is optional.
+
+Independent software by AMM Tec Labs for personal reference. Confirm duties, reporting times, weather and operational requirements through official sources. For help, email support@ammteclab.com without passwords or unredacted crew details.

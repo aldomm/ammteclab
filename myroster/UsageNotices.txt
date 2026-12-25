@@ -12,7 +12,7 @@ Data can be incomplete or wrong
 Imported schedules, crew, times, flight hours, aircraft, gates, passenger counts and airport references may be missing, delayed, outdated, misinterpreted or incorrect. Saved rosters are snapshots, not live notifications. Sync completion does not certify accuracy. Time-zone conversions and calculated totals are supplementary and must be checked against official records.
 
 Weather and runway information
-METAR, TAF, ATIS, runway indications and automatically generated alerts are supplementary displays only. A report may be unavailable, stale or outside the time of the flight. An alert is not an exhaustive hazard assessment. No alert does not mean conditions are safe. Current ATIS does not predict the runway that will be assigned; only current official sources and ATC instructions govern.
+METAR, TAF, ATIS, runway diagrams, wind components, cold altitude worksheets and automatically generated alerts are supplementary displays only. Runway illustrations do not indicate assignments or temporary closures. Manual wind entries and worksheet results are estimates. Use only current official charts, reports, NOTAMs and approved procedures for operations. A report may be unavailable, stale or outside the time of the flight. An alert is not an exhaustive hazard assessment. No alert does not mean conditions are safe. Current ATIS does not predict the runway that will be assigned; only current official sources and ATC instructions govern.
 
 Your responsibility
 You are solely responsible for deciding whether and how to use the app, verifying all information, protecting your account and complying with your employer’s rules, third-party terms and applicable law. Use only accounts and information you are authorized to access. Do not share passwords, roster records or other people’s personal information without authorization.
@@ -23,15 +23,20 @@ To the extent permitted by applicable law, the app and its information are provi
 Independent product and third-party rights
 eRoster is not affiliated with, endorsed by or certified by any airline, roster website provider, Apple, NOAA or the Hong Kong Civil Aviation Department. Third-party names identify their respective services. Documents and data remain subject to their owners’ rights and terms. Access through the app grants no right to redistribute them.
 
-Beta testing
+For existing beta testers
 TestFlight versions may change, expire or contain defects. Keep access to your official systems and do not rely on a beta copy as your only record. Report problems to support@ammteclab.com without including passwords or unnecessary personal information.
 
 Personal plans and sharing audiences
+An eTogether schedule post is visible to all current and future sharing connections. Review titles, dates and times before posting. Linked Calendar entries can update when you edit them. Choose recipients for a private family event.
+
 Shared notes do not change an official roster or establish that someone is available. Future plans are shared immediately with selected recipients through Upcoming plans; they are not scheduled for later delivery. Confirm arrangements directly. Delivery, reminders, alarms, widgets and countdowns may be delayed or unavailable; do not rely on them for emergencies or safety-critical decisions.
 
 Trade adverts are visible to matching approved Board members, including people outside your Friends list. Recent eCrew access is not independent employment verification. Possible trade · subject to AIMS approval. The app never submits or approves an official trade. Optional contact links open independent messaging services. Recipients may keep information they have already seen; dismissal, revocation and deletion cannot recall those copies.
 
+Personal logbooks
+When you connect eLogbook, review each flight, crew role, estimated credit and optional expiry date. You are responsible for your records. Keep independent backups and check the requirements of your licensing authority.
+
 Publisher and privacy contact
 Aldo Mendes Martins, operating under the AMM Tec Labs brand.
 Support and privacy requests: support@ammteclab.com.
-Updated 4 December 2026. Privacy and support: https://ammteclab.com/eroster/
+Updated 25 December 2026. Privacy and support: https://ammteclab.com/eroster/

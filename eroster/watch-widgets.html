@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apple Watch &amp; widgets · AMM Tec Labs</title><meta name="description" content="Try the eRoster duty countdown, add widgets and Watch complications, and restore a missing Apple Watch app."><link rel="canonical" href="https://ammteclab.com/eroster/watch-widgets.html"><link rel="stylesheet" href="public-docs.css"><link rel="stylesheet" href="watch-widgets.css"><script src="watch-widgets.js" defer></script><link rel="icon" href="/eroster/icon-192.png?v=0bcb08422661"><link rel="apple-touch-icon" href="/eroster/icon-192.png?v=0bcb08422661"><meta property="og:image" content="https://ammteclab.com/eroster/icon.png?v=d7f620211edb"><meta property="og:image:alt" content="eRoster HKG app icon"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="../">AMM <strong>Tec Labs</strong></a><nav aria-label="Documentation"><a href="index.html">eRoster</a><a href="together.html">eTogether</a><a href="watch-widgets.html" aria-current="page">Watch &amp; widgets</a><a href="/elogbook/">eLogbook</a><a href="help.html">Help</a><a href="gestures.html">Gestures</a><a href="faq.html">FAQ</a><a href="tour.html">Screenshots</a><a href="privacy.html">Privacy</a><a href="notices.html">Notices</a><a href="support.html">Support</a></nav></header><main id="main"><p class="eyebrow">eRoster HKG</p>
+<h1><img class="product-icon" src="/eroster/icon-192.png?v=0bcb08422661" alt="" width="56" height="56">Apple Watch &amp; widgets</h1>
+<p class="lead">See how long you have until report, departure or arrival. Tap the countdown on your watch face or Home Screen to open the duty.</p>
+<p class="ww-links"><a href="#watch-setup">Set up Apple Watch</a><a href="#widget-setup">Add widgets</a><a href="#weather-widgets-video">Watch the 51-second guide</a></p>
+
+<section class="ww-demo" id="countdown" aria-label="Duty countdown examples">
+  <fieldset class="ww-controls" hidden>
+    <legend>Choose a duty event</legend>
+    <label><input type="radio" name="ww-event" value="report" checked><span>Report</span></label>
+    <label><input type="radio" name="ww-event" value="departure"><span>Departure</span></label>
+    <label><input type="radio" name="ww-event" value="arrival"><span>Arrival</span></label>
+    <label><input type="radio" name="ww-event" value="standby"><span>Standby</span></label>
+  </fieldset>
+  <div class="ww-examples">
+    <figure>
+      <div class="ww-stage">
+        <div class="ww-band">
+          <div class="ww-watch">
+            <div class="ww-clock" data-ww="now">07:15</div>
+            <div class="ww-line"><span class="ww-blue">4 Dec</span><span class="ww-accent" data-ww="code">UO123</span></div>
+            <div class="ww-timer" data-ww="remaining">1h 15m</div>
+            <div class="ww-line ww-schedule">
+              <span><b class="ww-accent" data-ww="phase">RPT</b> <span data-ww="local">08:30</span></span>
+              <span class="ww-secondary" data-ww="utc">00:30Z</span>
+              <span data-ww="route">HKG–TPE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Apple Watch · Today’s duty</figcaption>
+    </figure>
+    <figure>
+      <div class="ww-stage">
+        <div class="ww-widget">
+          <div class="ww-line"><span class="ww-blue">Fri 4 Dec</span><span class="ww-accent">eRoster</span></div>
+          <div class="ww-accent" data-ww="event">Report</div>
+          <div class="ww-line">
+            <span class="ww-timer" data-ww="remaining">1h 15m</span>
+            <span><span data-ww="local">08:30</span> <span class="ww-secondary" data-ww="utc">00:30Z</span></span>
+          </div>
+          <div class="ww-flight">
+            <div><span class="ww-accent">UO123</span> &nbsp;HKG → TPE</div>
+            <div class="ww-details"><span class="ww-blue">DEP HKG</span> 23°C · 090/12kt · <span data-ww="observed">23:00Z</span></div>
+            <div class="ww-details"><span class="ww-blue">ARR TPE</span> 19°C · Cloudy · 20%<span data-ww="saved"></span></div>
+            <div class="ww-credit">Forecast: Open-Meteo · departure weather: METAR</div>
+          </div>
+          <div class="ww-ground" hidden>Standby · HKG<div class="ww-details">Airport standby</div></div>
+        </div>
+      </div>
+      <figcaption>iPhone Home Screen · Duty &amp; countdown</figcaption>
+    </figure>
+  </div>
+  <p role="status" aria-atomic="true" data-ww="summary">At 07:15 in Hong Kong, you have 1 hour 15 minutes until report at 08:30 (00:30 UTC).</p>
+  <p class="muted">Fictional examples. The large number shows time remaining. The smaller times show the scheduled event in local time and UTC (Z).</p>
+</section>
+
+<div class="grid ww-setup">
+  <section id="watch-setup">
+    <h2>Set up Apple Watch</h2>
+    <ol>
+      <li>Sync eRoster on your paired iPhone. In the Watch app, look under <strong>My Watch → Available Apps</strong> and install eRoster if listed. <a href="#watch-help">Using TestFlight?</a></li>
+      <li>Keep both devices nearby. Open eRoster on your unlocked watch to receive your saved duties.</li>
+      <li>Touch and hold the watch face. Tap <strong>Edit</strong>, swipe to <strong>Complications</strong> and select <strong>eRoster → Today’s duty</strong> in a compatible slot.</li>
+    </ol>
+    <p>Choose a rectangular, circular, corner or inline slot, depending on the face. Tap the complication to see each sector and a countdown with seconds.</p>
+    <a href="help.html#apple-watch">Apple Watch guide</a>
+  </section>
+  <section id="widget-setup">
+    <h2>Add iPhone or iPad widgets</h2>
+    <p>Open eRoster once after installing or updating it.</p>
+    <p><strong>Home Screen.</strong> Touch and hold an empty area, then choose <strong>Edit → Add Widget</strong>. Search for eRoster HKG and select <strong>Duty &amp; countdown</strong>. Choose small, medium or large, or extra large on iPad.</p>
+    <p>Medium and larger widgets can show departure weather and a forecast for your scheduled arrival. Use official weather briefings for flight decisions.</p>
+    <p><strong>Lock Screen.</strong> Touch and hold the screen and tap <strong>Customize</strong>. Choose <strong>Add Widgets</strong> below the clock for a rectangle or circle, or tap the date above it for one line.</p>
+    <p class="ww-links"><a href="help.html#phone-widgets">Home Screen guide</a><a href="help.html#lock-screen-widgets">Lock Screen guide</a></p>
+  </section>
+</div>
+
+<section id="watch-help">
+  <h2>Apple Watch and widget help</h2>
+  <details>
+    <summary>How do I install the TestFlight app or restore a missing complication?</summary>
+    <p>If you use TestFlight, open it on the paired iPhone and update eRoster. Open <strong>eRoster HKG → Information → App Details</strong>. If the build includes a compatible Watch app, use its <strong>Install</strong> or <strong>Update</strong> button.</p>
+    <p>If eRoster opens on the watch but the complication is missing, try another face or slot. Open both apps, check that your watch has duties, then select <strong>Today’s duty</strong> again. <a href="support.html">Contact support</a> if the app is still missing.</p>
+  </details>
+  <details>
+    <summary>What happens after report or on a day off?</summary>
+    <p>After report (RPT), the countdown advances to departure (DEP) and arrival (ARR) for each sector. Ground duties, simulator sessions and standby count down to report or start, then to the end of duty.</p>
+    <p>On a day off you’ll see your next saved duty. Widgets and complications show <strong>&lt;1m</strong> in the final minute. <a href="help.html#apple-watch-countdown">Read the countdown guide</a>.</p>
+  </details>
+  <details>
+    <summary>How do I refresh a changed duty?</summary>
+    <p>Sync eRoster on your iPhone after a roster change. Open eRoster on your watch and tap <strong>Refresh</strong> to request the iPhone’s saved roster. Only the phone connects to eCrew for this update. The system controls when widgets and complications refresh.</p>
+  </details>
+  <details>
+    <summary>Can I hide duty details on just the Lock Screen?</summary>
+    <p>Yes. In eRoster, open <strong>Settings → Notifications &amp; widgets</strong> and turn off Lock Screen details. You can control Home Screen widgets, Watch complications and notifications separately. Keep the watch connected while new settings sync. <a href="help.html#presentation-privacy">Review display privacy</a>.</p>
+  </details>
+</section>
+<section class="video-card" id="weather-widgets-video" aria-labelledby="weather-widgets-video-title"><div><p class="eyebrow">Watch the walkthrough · 51 seconds</p><h2 id="weather-widgets-video-title">Weather, widgets &amp; Apple Watch</h2><p>Check the forecast hour and saved weather, then add a widget or Watch complication. The large number is the remaining time. For standby, simulator and ground duties, it can also count down to the end of duty.</p><p>TestFlight users should check <a href="watch-widgets.html#watch-help">Watch installation in TestFlight</a> if the app is missing.</p><p class="media-note" id="weather-widgets-video-description">Fictional examples with synthetic English narration. Illustrative displays. Use official weather briefings.</p><p><a href="videos/weather-widgets/video.mp4?v=0493ad13e4f6">Open full-size video</a> · <a href="watch-widgets.html#countdown">Try the countdown</a></p><details><summary>Read the transcript</summary><p>Keep useful details close, in the app and at a glance.</p><p>Civil weather comes from Open-Meteo. Tap a forecast for its forecast hour, retrieval time and source.</p><p>TAF excerpts match departure at the origin and arrival at the destination. They supplement your official briefing.</p><p>Each flight stops updating weather at departure. After the duty, you see its last saved pre-departure record, with timestamps.</p><p>No earlier download means no saved weather. A later report won’t fill the gap.</p><p>Add eRoster from your iPhone’s Home Screen widget gallery. Larger widgets show more duty details. Lock Screen widgets are available too.</p><p>On Apple Watch, install eRoster from the Watch app on iPhone, then add its complication in the watch face editor.</p><p>The large number is time remaining: report, departure, arrival, then the next duty. It is not the scheduled clock time.</p><p>Sync after roster changes. Choose which details appear in Settings, Notifications and widgets.<br></p></details></div><figure><video controls playsinline preload="none" width="1080" height="1920" poster="videos/weather-widgets/poster.jpg?v=ad4b659f8906" aria-label="Weather, widgets &amp; Apple Watch" aria-describedby="weather-widgets-video-description"><source src="videos/weather-widgets/video.mp4?v=0493ad13e4f6" type="video/mp4"><track kind="captions" src="videos/weather-widgets/captions-en.vtt?v=a12f2548835d" srclang="en" label="English"><p><a href="videos/weather-widgets/video.mp4?v=0493ad13e4f6">Play the video</a> or <a href="videos/weather-widgets/transcript.txt">read the transcript</a>.</p></video><figcaption>Tap play · Sound and English captions available</figcaption></figure></section></main><footer><p>Independent apps. Always verify official roster and operational information.</p><p><a href="privacy.html">Privacy</a> · <a href="notices.html">Usage notices</a> · <a href="mailto:support@ammteclab.com">support@ammteclab.com</a></p><p>© 2026 AMM Tec Labs</p></footer></body></html>

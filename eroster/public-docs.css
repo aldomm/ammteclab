@@ -11,3 +11,31 @@ h1 .product-icon{width:1.1em;height:1.1em;vertical-align:-.16em;border-radius:23
  .guide-steps li.active{background:#443243;color:#fff}.skip:focus{color:white}
  a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#dbc7f4}
 }
+
+/* Product introductions and illustrated flight guides. */
+.product-intro,.airport{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,5vw,68px);align-items:center;padding-block:30px}
+.airport{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);border-block:1px solid #9575ae55}
+.airport h2{margin:0}.airport h3{margin:20px 0 4px}.airport p{margin:8px 0}
+.airport .muted{margin:20px 0 0}
+.screen-link{font-size:15px;text-align:center;font-weight:650}
+.screen-link img,.airport img{display:block;height:auto;width:min(100%,365px);margin:0 auto 12px;box-shadow:0 16px 36px #25144525;border-radius:7% / 5.6%}
+.button.outline{background:transparent;color:#70498e;box-shadow:inset 0 0 0 1px currentColor}
+.button.outline:hover{background:#8963ab18}
+.suite-links{margin-block:28px;gap:18px}
+.suite-links .card{display:flex;flex-direction:column}
+.suite-links .card h2{font-size:23px;margin:0}
+.suite-links .card a{margin-top:auto}
+.connect-steps{padding-left:1.4em;max-width:80ch}
+.connect-steps li{padding:0 0 14px 8px}
+.connect-steps li::marker{font-weight:750;color:#795396}
+body{overflow-wrap:anywhere}
+.video-card>div{min-width:0}
+@media(max-width:760px){
+ .product-intro,.airport{grid-template-columns:1fr;padding-block:12px}
+ .airport img{grid-row:2}.product-intro .eyebrow{margin-top:0}
+ .screen-link img,.airport img{max-width:310px}
+ nav{gap:8px 14px;margin-top:12px}nav a{padding-block:2px}
+}
+@media screen and (prefers-color-scheme:dark){
+ .button.outline,.connect-steps li::marker{color:#dbc7f4}
+}

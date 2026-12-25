@@ -1,14 +1,24 @@
 eTogether HKG
-Shared plans for the people around your roster.
+Compare the days your connections share, post a day off and plan time together. You can use eTogether with family, friends and eRoster crew without an airline login.
 
-Connect by private QR with eRoster crew, family or other eTogether users. No airline login is required. View only the simplified roster dates that a crew member chooses to share. Two eTogether users must both approve shared notes.
+Connect with one QR code
 
-Add a note for one day or one inclusive period. Send a private copy to each allowed recipient, including a batch to all allowed contacts. Replies and read status stay separate. Upcoming plans includes both Sent and Received, even for dates before any roster is published. Future-month plans appear on the calendar when their month arrives; the calendar itself stays current month plus next only when a roster is available.
+Choose Friend or Family. Show the code in person or use Share QR with approval to send it privately. For a shared image, check who accepted and approve them under Invitations. Each code works once and expires after 24 hours.
 
-Edit or delete your sent plans if arrangements change. Privately dismiss received entries, restore hidden messages or turn off incoming tagged batch messages. Older unmarked copies can be dismissed individually. View filters and editable contact order help you organize Friends & Family.
+New Family connections start with private notes on. Friend starts with notes off. Two eTogether users can each change their choice in Settings. For crew connections, the crew member chooses the roster dates you can see and controls Shared notes & events.
 
-Protect access with Face ID, Touch ID or your device passcode. Optional aggregate usage reporting starts off and can be changed in Settings. Shared entries may contain personal information; only include what you are comfortable sharing and remember that recipients can save copies.
+Post your schedule
 
-An independent personal-planning companion by AMM Tec Labs. It does not update an official crew roster, guarantee availability, or provide emergency messaging. Not an airline login, flight-operations or Trade Board app. Support: support@ammteclab.com.
+Tap your day and choose Edit my schedule. Add a day off or an activity, choose events from iPhone Calendar or import an .ics file. Review your selection before you tap Post to my connections. The titles, dates and times you post are visible to all your current and future sharing connections.
 
-Look for the pale heart inside a Soft Lavender calendar. Earlier builds may have a different icon.
+For iPhone Calendar events, turn on Keep selected events in sync to reflect later edits, moves and deletions. Choose each recurring date separately. eTogether checks for changes when you open the app and when iOS allows a background refresh. Removing a linked event from your shared schedule leaves the original in Calendar.
+
+Invite someone privately
+
+Tap a day and choose Add family event. Select the recipients, give the event a title and add a time if you like. Turn on Invite to join so each person can reply privately with “I can join” or “Can’t join”.
+
+Use Plans to send a note for one day or a longer visit. Each recipient gets a separate copy with private replies and read status. In Upcoming plans, check Sent and Received even before the roster for that month arrives. You can edit or delete your own messages, dismiss incoming messages or restore them later.
+
+Privacy and support
+
+Protect the app with Face ID, Touch ID or your device passcode. Optional usage reporting starts off. Share only what you are comfortable with others keeping. Personal plans leave official duties unchanged. For help, email support@ammteclab.com.

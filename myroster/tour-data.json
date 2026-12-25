@@ -5,7 +5,7 @@
     "group": "Latest features",
     "summary": "Notifications, Home Screen widgets, Lock Screen widgets and Watch complications have independent detail controls. Current details remain visible until you change them.",
     "steps": [
-      "Requires the supporting app update."
+      "Open Settings → Notifications & widgets. Choose the details to show on each display."
     ],
     "help": "presentation-privacy",
     "image": "screenshots/display-privacy.png"
@@ -16,7 +16,7 @@
     "group": "Latest features",
     "summary": "Fictional example of a joined message band. Future plans are available to sender and recipients in Upcoming plans. Calendar dates remain limited to the roster window.",
     "steps": [
-      "Requires the supporting app update."
+      "Open Plans and choose a start and end date. Select the recipients before sending."
     ],
     "help": "shared-plans",
     "image": "screenshots/shared-periods.png"
@@ -25,12 +25,12 @@
     "id": "roster",
     "title": "Your month, at a glance",
     "group": "Roster",
-    "summary": "A compact matrix that keeps the whole duty readable. Busy days resize independently; portrait shows compact full/day sync stamps and landscape hides the footer. Tiny gate/registration labels and wrapped hotel names remain.",
+    "summary": "Compare duties across dates. In portrait, the sync times show when the roster was last refreshed.",
     "steps": [
-      "Saved opening months appear first; remaining history loads afterward. Return from another app to the same position on the same day. Swipe across dates; the month header follows the visible month.",
-      "Tap a flight number for details, or a lavender report time for an FDP scenario.",
-      "the monthly header uses the website Block Hours total. Daily FLT counts numeric flight identifiers only; HQ1/RE09 remain duties. Numeric return-to-origin flights still count.",
-      "Read each day’s FLT footer. Overnight sectors count in full on their arrival date. Gate sits below report, registration below [aircraft type], and hotel names wrap without a leading Rest or slash suffix. Pinch to read tiny labels; actual-time digits stay normal size."
+      "Swipe across the dates. The month heading follows the first visible date. Tap the info button for that month’s totals, rolling figures and training expiries.",
+      "Tap a flight number for details or a lavender report time for an FDP scenario.",
+      "The daily FLT total counts operating flights on their arrival date. Standby, ground work and training are separate.",
+      "Spread two fingers to read smaller labels. Lift one and slide the other to pan. Lift the last finger to reset."
     ],
     "help": "matrix",
     "image": "screenshots/roster.webp"
@@ -91,11 +91,11 @@
     "id": "flight",
     "title": "One flight, one clear card",
     "group": "Flight & duty",
-    "summary": "Route, local and UTC times, aircraft, gate and passenger information.",
+    "summary": "View local and UTC times, flight duration and available aircraft, gate and passenger details.",
     "steps": [
-      "Tap the flight number in the matrix.",
-      "Swipe to another flight in the same duty.",
-      "PAX, gate, registration and crew reflect the last roster sync; weather refresh is separate."
+      "Tap a flight number, then swipe between sectors in the same duty.",
+      "In Cockpit Crew view, tap the airport code for Personal notes, Weather considerations and Runways & wind where available.",
+      "Roster fields reflect the last sync. Forecasts have separate retrieval times."
     ],
     "help": "details",
     "image": "screenshots/flight.webp"
@@ -117,11 +117,11 @@
     "id": "duty",
     "title": "Training and other duties",
     "group": "Flight & duty",
-    "summary": "A condensed card for duties that are not flight sectors.",
+    "summary": "Follow training, ground work and standby through the day.",
     "steps": [
-      "Tap a duty such as PC or RT in the matrix.",
-      "Read the available schedule, location and participants.",
-      "Crew and other fields appear only when the roster website supplies them."
+      "Tap a duty such as PC or RT in the roster to see the available times and crew.",
+      "On widgets and Apple Watch, check the countdown to report or start, then to duty end.",
+      "Open the info button on the main roster and scroll to Expiries for the latest saved training records."
     ],
     "help": "details",
     "image": "screenshots/duty.webp"
@@ -130,11 +130,11 @@
     "id": "weather",
     "title": "Read the full weather report",
     "group": "Flight & duty",
-    "summary": "METAR and TAF remain separate from roster synchronization.",
+    "summary": "Check forecast coverage and the times of the saved reports.",
     "steps": [
-      "Tap a weather summary in flight details.",
-      "Inspect the full report and its issue, observation and validity times.",
-      "Before departure, weather refreshes independently; afterward each flight keeps its last saved pre-departure weather. Optional background refresh updates weather only. The sample report is fictional, not live weather."
+      "In Cockpit Crew view, open an aviation weather summary in Flight Details.",
+      "Compare observation, issue and validity times. The departure airport uses departure time and the destination uses arrival time.",
+      "After departure, the flight retains the last successfully saved pre-departure weather. Missing reports remain unavailable. The report pictured is an example."
     ],
     "help": "weather",
     "image": "screenshots/weather.webp"
@@ -143,11 +143,11 @@
     "id": "weather-rules",
     "title": "Understand weather highlights",
     "group": "Flight & duty",
-    "summary": "Know what the app flags—and what those flags cannot establish.",
+    "summary": "See which forecast details prompted a weather alert.",
     "steps": [
-      "Open Weather alert rules from flight details.",
-      "Review the visibility, ceiling, wind and significant-weather thresholds.",
-      "These highlights are incomplete attention aids, not a briefing or aircraft operating limits."
+      "In Cockpit Crew view, tap an airport and expand Weather considerations.",
+      "Review any applicable forecast group and hourly model values. A cold-weather alert may offer Estimate altitude correction.",
+      "Use How these cues work for the app’s assumptions. Check official weather, charts, NOTAMs and company procedures."
     ],
     "help": "weather",
     "image": "screenshots/weather-rules.webp"
@@ -169,11 +169,11 @@
     "id": "reminder",
     "title": "A reminder for one duty",
     "group": "Planning",
-    "summary": "Set a named notification relative to that duty’s report time.",
+    "summary": "Choose how early to receive a reminder before the duty’s report time.",
     "steps": [
-      "Open the report reminder link from Flight Details.",
-      "For zero days, choose a lead time in 15-minute steps—even if it crosses midnight.",
-      "For one or more days, choose the earlier date and local time of day. Check the calculated reminder time."
+      "Open the bell in Flight Details. Select Notification or, on supported devices with iOS 26 or later, Alarm.",
+      "Choose a lead time in 15-minute steps or select an earlier day and local time. Check the scheduled time and save.",
+      "If a sync changes report time, choose Update to keep the same lead time or Keep it as is to preserve the reminder time."
     ],
     "help": "notifications",
     "image": "screenshots/reminder.webp"
@@ -182,11 +182,11 @@
     "id": "general-reminder",
     "title": "Make reminders a habit",
     "group": "Planning",
-    "summary": "Apply a general timing rule to saved future report times.",
+    "summary": "Apply one rule to saved future report times.",
     "steps": [
-      "Open the bell, then the general reminder option.",
-      "Choose a rule such as 1:30 before, or two days before at 09:00.",
-      "Allow iOS notifications and review them after roster changes. Delivery still depends on device settings."
+      "Open the bell and choose the general reminder option.",
+      "Set the lead time, such as 90 minutes before report. Choose how to receive the reminder and allow the relevant permission.",
+      "Rules follow updated report times. Reopen eRoster to schedule future reminders as space becomes available."
     ],
     "help": "notifications",
     "image": "screenshots/general-reminder.webp"
@@ -195,11 +195,11 @@
     "id": "friends",
     "title": "Find time together",
     "group": "Sharing",
-    "summary": "See shared roster dates and private plans together. Saved data appears first; live changes arrive while connected.",
+    "summary": "Compare shared days and make private plans with eRoster and eTogether contacts.",
     "steps": [
-      "Exchange sharing QR codes and approve the audience.",
-      "Pull down to refresh; use Settings to reorder people or filter eTogether and crew friends.",
-      "Open Plans for one-day messages, periods, private batches and Upcoming plans."
+      "Choose Friend or Family. One person shows a QR code in person or uses Share QR with approval. Approve a remote request in Invitations.",
+      "New contacts initially see all available roster dates. Review Shared roster dates and Shared notes & events for each person.",
+      "Use Plans to send private messages and check Upcoming plans. Pull down to refresh shared rosters."
     ],
     "help": "friends",
     "image": "screenshots/friends.webp"
@@ -210,7 +210,7 @@
     "group": "Sharing",
     "summary": "A clean monthly matrix with the owner’s name beneath the title.",
     "steps": [
-      "Open Settings → Sharing.",
+      "Open Settings → Sharing & exports → Share roster PDF.",
       "Choose current month, or current and next month when available.",
       "Preview the PDF, then use Share to choose a destination or Print. Share only where authorized."
     ],
@@ -219,13 +219,13 @@
   },
   {
     "id": "backup",
-    "title": "Move your saved history",
+    "title": "Save and merge a roster backup",
     "group": "Sharing",
     "summary": "Transfer roster data between app instances without another website sync.",
     "steps": [
-      "Open Settings → Import / export roster backup.",
+      "Open Settings → Sharing & exports → Import / export roster backup.",
       "Save the file, then Import and merge in the destination app.",
-      "Credentials, reminders, preferences and separate Original snapshots are not transferred. Protect personal roster files."
+      "A regular backup excludes credentials, reminders, preferences and comparison originals. For a phone change with comparison originals and sharing connections, use Move to a new iPhone."
     ],
     "help": "backup",
     "image": "screenshots/backup.webp"
@@ -234,11 +234,11 @@
     "id": "pilotlog",
     "title": "Export to PILOTLOG",
     "group": "Sharing",
-    "summary": "Prepare a compatible CSV and inspect the import preview.",
+    "summary": "Use the four-step export assistant. The example shows an earlier layout.",
     "steps": [
-      "Enter your two-character company prefix in the export form.",
-      "Select a date range or use all saved dates, then tap Prepare CSV.",
-      "Review the export assumptions and the destination app’s import preview."
+      "In Settings → Logbook exports, choose the CrewLounge PILOTLOG assistant. Select dates and enter the two-character company prefix.",
+      "Choose Continue. Review the records and assumptions, confirm the review and choose Save CSV.",
+      "Follow the import instructions and check the preview in CrewLounge PILOTLOG. Check for previously imported flights to avoid duplicates."
     ],
     "help": "logbooks",
     "image": "screenshots/pilotlog.webp"
@@ -247,11 +247,11 @@
     "id": "logten",
     "title": "Export to LogTen",
     "group": "Sharing",
-    "summary": "A separate export format with the same reviewable roster fields.",
+    "summary": "Use the four-step export assistant. The example shows an earlier layout.",
     "steps": [
-      "Enter your two-character company prefix in the export form.",
-      "Select a date range or use all saved dates, then tap Prepare CSV.",
-      "Review the export assumptions and the destination app’s import preview."
+      "In Settings → Logbook exports, choose the LogTen Pro assistant. Select dates and enter the two-character company prefix.",
+      "Choose Continue. Review the records and assumptions, confirm the review and choose Save CSV.",
+      "Follow the import instructions and check the preview in LogTen Pro. Check for previously imported flights to avoid duplicates."
     ],
     "help": "logbooks",
     "image": "screenshots/logten.webp"
@@ -260,11 +260,11 @@
     "id": "settings",
     "title": "Choose your view and sync scope",
     "group": "Setup & controls",
-    "summary": "Choose Pilot or Cabin Crew, set Default View, and use three pull stages.",
+    "summary": "Choose Cockpit Crew or Cabin Crew, set the opening view and select a sync range.",
     "steps": [
       "Default View offers current/next month, full history or today onward. Save and Sync downloads current/next month and applies that view. Website & login is separate.",
       "Pull for today’s reporting duties, farther through the next day off, or deepest for current + next month. Release to start; retract to shorten the scope.",
-      "Use Download Past Rosters for a selected month or the past 12 months. Next month appears only when available.",
+      "Use Download Past Rosters for a chosen month, the past 12 months or a starting month to extend your saved history.",
       "Today Only also refreshes affected saved monthly summaries without downloading every duty detail. Previous totals retain their date if that request fails."
     ],
     "help": "sync",
@@ -278,7 +278,7 @@
     "steps": [
       "Choose your appearance in Settings.",
       "Set whether opening the app places today at the left edge.",
-      "Choose current + next month or full saved history without deleting older months."
+      "Choose Today + next month, Current + next month or Full saved history. Older saved months stay available."
     ],
     "help": "saved",
     "image": "screenshots/roster-dark.webp"
@@ -287,11 +287,11 @@
     "id": "setup",
     "title": "Start with your own roster website",
     "group": "Setup & controls",
-    "summary": "Save your authorized connection details and start the first sync.",
+    "summary": "Connect to your authorized eCrew website or try the demo.",
     "steps": [
-      "Read the usage notices, then enter the HTTPS roster website, Crew ID and password.",
-      "Choose Save and Sync and authenticate on your device.",
-      "Keep the app open; if the website requests verification, use Connection and Resume."
+      "Review the usage notices. Choose Cockpit Crew or Cabin Crew, check the prefilled website and enter your Crew ID and password.",
+      "Tap Save and Sync, authenticate and keep the app open. If sign-in pauses, read the warning before trying again. Contact crew IT if locked out or on your last attempt.",
+      "To explore fictional data without signing in, choose Settings → Open demo."
     ],
     "help": "start",
     "image": "screenshots/setup.webp"
@@ -300,11 +300,11 @@
     "id": "help",
     "title": "Help that travels with you",
     "group": "Setup & controls",
-    "summary": "Search the same guide inside the app, even while offline.",
+    "summary": "Browse the guide inside the app while offline.",
     "steps": [
       "Open Settings → Help & gestures.",
       "Search for a gesture, tool or task.",
-      "Open a topic for illustrated steps and tap numbered pointers for explanations. The website guide uses the same source content; development-only changes are marked until their TestFlight release."
+      "Open a topic and tap the numbered pointers to read their explanations. Some images show earlier layouts."
     ],
     "help": "gestures",
     "image": "screenshots/help.webp"
@@ -316,7 +316,7 @@
     "summary": "Clear limitations, privacy information and support.",
     "steps": [
       "Read the usage notices before getting started.",
-      "Use Settings → About for notices, privacy and support.",
+      "Open Settings → About for notices and privacy. Contact information is under Help & support.",
       "The app is for entertainment only, not official operational documents or duty-legality decisions."
     ],
     "help": "privacy",
@@ -341,7 +341,7 @@
     "group": "Sharing",
     "summary": "Create a PDF from saved data without another sync.",
     "steps": [
-      "Open Settings → Sharing.",
+      "Open Settings → Sharing & exports → Share roster PDF.",
       "Select Current month or Current + next month.",
       "Tap Share roster PDF, review the preview, then choose Share or Print."
     ],
